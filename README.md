@@ -5,7 +5,7 @@ Senior Software Engineer in Lagos, Nigeria (UTC+1), working remotely. I start wi
 - **Now:** Duplo, a business banking platform. I led the engineering of its multi-step compliance onboarding system, designed its event-driven notifications across email, Slack and in-app, and built its A/B testing framework for user onboarding.
 - **Products built for organizations and business owners:**
   - National Rights Exchange (NRE), music rights and royalties. Live.
-  - Lagos Jetski Riders, club ordering and access. Live.
+  - Lagos Jetski Riders, club ordering, and door security hardware connected to member access. Live.
   - Padel Collective, court booking and payments.
   - My Money Decisions, financial education and AI insights for Nigerian retail investors.
 - **How I work:** I like owning systems end to end, from schema design to production monitoring, and taking on larger scope and responsibility as products grow.
